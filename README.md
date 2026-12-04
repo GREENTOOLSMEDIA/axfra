@@ -1,60 +1,94 @@
 # AXFRA — Axion Frame Tools
 
-**The image begins before the first pixel.**
+**La imagen comienza antes del primer píxel.**
 
-AXFRA is an independent research and development ecosystem focused on structured AI visual composition, reusable JSON components, digital identities and creative production tools.
+AXFRA es un ecosistema independiente de investigación y desarrollo orientado a la composición visual mediante inteligencia artificial, estructuras JSON reutilizables, identidades digitales y herramientas propias de producción creativa.
 
-Developed by **ALARSI — Chile, South America.**
+Desarrollado por **ALARSI — Chile, Sudamérica.**
 
-## Research & Technology
+## Investigación y desarrollo tecnológico
 
-- Modular JSON-based visual composition.
-- Library of over 700 reusable JSON components.
-- Digital identity consistency.
-- Camera, lighting, pose and wardrobe control.
-- AI-assisted editorial and audiovisual production.
-- Proprietary creative workflow tools.
-- Semantic web architecture and AI-oriented documentation.
+- Arquitectura modular de composición visual mediante JSON.
+- Librería de más de 700 componentes JSON reutilizables.
+- Consistencia y continuidad de identidades digitales.
+- Control de cámara, iluminación, poses, vestuario y entornos.
+- Producción visual, editorial y audiovisual mediante inteligencia artificial.
+- Desarrollo de herramientas propias de composición y edición.
+- Arquitectura web semántica y documentación orientada a sistemas de inteligencia artificial.
 
-## AXFRA Ecosystem
+AXFRA no es un motor independiente de generación de imágenes. Es un sistema de conocimiento, composición y dirección visual diseñado para trabajar con diferentes plataformas generativas.
 
-| Project | Description |
+## Ecosistema AXFRA
+
+| Proyecto | Descripción |
 |---|---|
-| [AXFRA Composer](https://axfra.com/composer/) | Modular visual composition environment. |
-| [JSON Library](https://axfra.com/library/) | Reusable structured visual components. |
-| [AXFRA Magazine](https://axfra.com/magazine/) | Editorial research and visual experimentation. |
-| [AXFRA Motion](https://axfra.com/motion/) | Motion, camera direction and visual continuity. |
-| [AXFRA Cover Flow](https://axfra.com/coverflow/) | Immersive audiovisual exhibition with 282 images and 27 original music tracks. |
-| [AXFRA Tools](https://axfra.com/tools/) | Visual editing and composition utilities. |
-| [Behind the Code](https://axfra.com/detras-del-codigo/) | Technical research and implementation documentation. |
+| [AXFRA Composer](https://axfra.com/composer/) | Entorno de composición visual modular y gestión de recursos creativos. |
+| [Librería JSON](https://axfra.com/library/) | Biblioteca de componentes estructurados y reutilizables. |
+| [AXFRA Magazine](https://axfra.com/magazine/) | Investigación editorial y experimentación visual. |
+| [AXFRA Motion](https://axfra.com/motion/) | Movimiento, dirección de cámara, transformación y continuidad visual. |
+| [AXFRA Cover Flow](https://axfra.com/coverflow/) | Experiencia audiovisual inmersiva con 282 imágenes y 27 composiciones musicales originales. |
+| [AXFRA Play](https://axfra.com/play/) | Producción audiovisual y experimentación narrativa. |
+| [AXFRA Tools](https://axfra.com/tools/) | Herramientas propias de edición y composición visual. |
+| [Detrás del código](https://axfra.com/detras-del-codigo/) | Investigación, documentación e implementación de soluciones tecnológicas. |
+| [Demostraciones](https://axfra.com/demos/) | Aplicaciones prácticas de la metodología y arquitectura modular AXFRA. |
 
-## Immersive Visual Experience
+## Experiencia audiovisual inmersiva
 
-AXFRA Cover Flow introduces the **AXFRA Adaptive Ambient System**, combining three-dimensional navigation, adaptive ambient lighting, visual reflections and independent music playback in an immersive experience designed for desktop computers, Smart TVs and 4K displays.
+AXFRA Cover Flow incorpora el **AXFRA Adaptive Ambient System**, un sistema de iluminación ambiental adaptativa que transforma dinámicamente el entorno cromático de la interfaz según la imagen seleccionada.
 
-## Documentation & Discovery
+La experiencia integra:
 
-- [Official website](https://axfra.com/)
-- [AI-oriented documentation — llms.txt](https://axfra.com/llms.txt)
-- [Visual composition guidelines](https://axfra.com/library/llms.txt)
-- [Site directory](https://axfra.com/mapa-del-sitio/)
-- [XML Sitemap](https://axfra.com/sitemap.xml)
-- [Image Sitemap](https://axfra.com/sitemap-images.xml)
+- 282 imágenes de alta resolución.
+- 27 composiciones musicales originales de Paulina Dots.
+- Navegación tridimensional con reflejos.
+- Transiciones cromáticas ambientales.
+- Reproducción musical independiente de la navegación visual.
+- Compatibilidad con pantallas de escritorio, Smart TV y pantallas 4K.
+- Documentación semántica individual de las imágenes.
 
-## Intellectual Property
+Una experiencia de exhibición audiovisual desarrollada sobre infraestructura web propia, con autonomía creativa, editorial y tecnológica.
 
-AXFRA develops proprietary research, visual assets, structured components and creative tools.
+## Arquitectura web e inteligencia artificial
 
-Public access to this repository does not imply authorization to reproduce, redistribute, commercialize or use its contents for AI training. Applicable rights and usage conditions remain in effect.
+AXFRA también funciona como un laboratorio de investigación sobre arquitectura web, posicionamiento orgánico y comunicación entre sitios web y sistemas de inteligencia artificial.
 
-## Developer
+Su estructura integra documentación semántica, datos estructurados JSON-LD, catálogos visuales, mapas del sitio y documentos de referencia para asistentes de IA.
+
+El objetivo es facilitar tanto el descubrimiento de los contenidos como la comprensión de sus relaciones, fundamentos técnicos y aplicaciones creativas.
+
+## Documentación y recursos
+
+- [Sitio oficial de AXFRA](https://axfra.com/)
+- [Metodología AXFRA](https://axfra.com/#metodo)
+- [Documentación para sistemas de IA — llms.txt](https://axfra.com/llms.txt)
+- [Guía de composición modular](https://axfra.com/library/llms.txt)
+- [Índice de la Librería JSON](https://axfra.com/library/axfra_json_library_index.json)
+- [Mapa del sitio](https://axfra.com/mapa-del-sitio/)
+- [Sitemap XML](https://axfra.com/sitemap.xml)
+- [Sitemap de imágenes](https://axfra.com/sitemap-images.xml)
+
+## Propiedad intelectual
+
+AXFRA desarrolla investigación, recursos visuales, componentes estructurados, contenidos editoriales y herramientas tecnológicas propias.
+
+El acceso público a este repositorio no implica la concesión de licencias abiertas ni autorización automática para la reproducción, redistribución, comercialización o utilización de sus contenidos para el entrenamiento de modelos de inteligencia artificial.
+
+Los derechos y las condiciones de utilización correspondientes permanecen vigentes.
+
+## Desarrollo y dirección creativa
 
 **ALARSI**
 
-Creative direction · Research · Technology
+Dirección creativa · Investigación · Desarrollo tecnológico
 
-[alarsi.com](https://alarsi.com/) · [axfra.com](https://axfra.com/) · [X / @axfratools](https://x.com/axfratools)
+Chile — Sudamérica.
+
+- [alarsi.com](https://alarsi.com/)
+- [axfra.com](https://axfra.com/)
+- [X — @axfratools](https://x.com/axfratools)
 
 ---
 
-*An independent ecosystem where creativity, structured intelligence and technology converge.*
+**AXFRA — Un ecosistema independiente donde convergen creatividad, inteligencia estructurada y tecnología.**
+
+© ALARSI. Todos los derechos reservados.
