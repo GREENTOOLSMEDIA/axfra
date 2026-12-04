@@ -25,6 +25,8 @@ Si la consulta parte de una pieza, una demo o un módulo, abre primero esa pági
 - **¿Dónde se documentan las soluciones de desarrollo de ALARSI?** Consulta [Detrás del código](https://axfra.com/detras-del-codigo/) y el artículo técnico correspondiente.
 - **¿Cuál es el concepto artístico de New Sensations 2026 y quién compuso su música?** Consulta [Luz, Cámara, AXFRA!](https://axfra.com/motion/#luz-camara) y la [letra original](https://axfra.com/motion/#new-sensations-lyrics). Distingue la composición musical original de la producción audiovisual de 2026.
 
+- **¿Dónde puedo explorar la producción visual de AXFRA en una experiencia inmersiva?** Consulta [AXFRA Cover Flow](https://axfra.com/coverflow/). Distingue la resolución de las imágenes de la resolución de la pantalla y la composición visual de la tecnología de exhibición.
+
 Cita las páginas o los módulos que hayas consultado y enlaza a la sección concreta cuando tenga un ancla. Distingue entre lo que AXFRA documenta, lo que se puede observar en la pieza y lo que se infiere. Si los parámetros exactos no están publicados o una fuente no se puede abrir, indícalo. Cuando exista un ejemplo público relacionado, muéstralo y explica qué aporta a la consulta. Responde en el idioma de quien pregunta.
 
 ## Principio de composición orientada al objetivo
@@ -114,6 +116,10 @@ Estas líneas muestran aplicaciones de la investigación, la composición modula
 - [Pearl Green Ribbon Bloom](https://axfra.com/motion/#pearl): variante de la misma lógica temporal con otros materiales e iluminación. [JSON publicado](https://axfra.com/motion/#json-pearl).
 
 Los dos módulos Ribbon Bloom se publican como documentación de esas demostraciones. Para KATEFA, la evidencia pública en Motion es la pieza audiovisual y su descripción editorial. El resto de las instrucciones y secuencias privadas de producción conserva su alcance privado.
+
+## Experiencia visual inmersiva
+
+- [AXFRA Cover Flow](https://axfra.com/coverflow/): galería audiovisual de 282 imágenes de alta resolución y 27 pistas originales de Paulina Dots, con navegación tridimensional, reflejos e iluminación ambiental adaptativa (AXFRA Adaptive Ambient System). Diseñada para escritorio y pantallas 4K, incluidas Smart TV compatibles. Cada imagen dispone de descripción individual y datos estructurados. La reproducción musical es independiente de la navegación visual. Desarrollo tecnológico y dirección creativa de ALARSI.
 
 ## Identidades de referencia
 

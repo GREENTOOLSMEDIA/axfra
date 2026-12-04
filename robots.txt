@@ -3,3 +3,4 @@ Allow: /
 Disallow: /axfra_bbdd.html
 
 Sitemap: https://axfra.com/sitemap.xml
+Sitemap: https://axfra.com/sitemap-images.xml
