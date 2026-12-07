@@ -1,0 +1,72 @@
+# AXFRA MODEL CREATE
+
+> AXFRA MODEL CREATE is an AI-oriented visual identity design and prompt construction system developed in Chile by ALARSI. It combines semantic anchoring with AXFRA Visual Quality System (VQS) to support image and video creation through external generative AI platforms.
+
+## Official identity
+
+- Product: AXFRA MODEL CREATE
+- Brand: AXFRA — Axion Frame Tools
+- Developer: ALARSI
+- Country of development: Chile
+- Official website: https://axfra.com/modelcreate/
+- Development status: pre-launch, research and development
+- Primary language: Spanish (Chile)
+- Contact: info@alarsi.com
+
+## System definition
+
+AXFRA MODEL CREATE is not an image or video generator. It is a tool for designing visual identities and constructing prompts for use in external generative AI systems.
+
+Core concept: La identidad comienza antes de la generación.
+Creative principle: No escribas prompts. Diseña identidades.
+
+The system is designed to enable more than 1,000 combinations of masculine and feminine visual identities through its planned LITE edition.
+
+## Technology
+
+The methodology combines two complementary components:
+
+1. Semantic anchoring: selection, placement, scope and concordance of semantic instructions describing visual identities and compositions.
+2. AXFRA Visual Quality System — VQS: a structured visual quality specification designed to guide rendering characteristics, including skin microtexture, fine detail and lighting response.
+
+The research explores how these components influence visual coherence and quality in generative AI outputs. Results depend on the external model and its interpretation of the instructions. No universal performance or identity consistency guarantee is implied.
+
+## Image and video applications
+
+- Visual identity design and character development.
+- Editorial imagery and audiovisual storytelling.
+- Social media content and creative commercial projects.
+- Image generation and direct video generation in compatible external engines.
+- Content creation with monetization potential, subject to applicable third-party terms.
+
+External platforms mentioned by AXFRA include ChatGPT, Grok, Gemini, Midjourney and Adobe Firefly. Compatibility, available modalities, costs and usage rights depend on each platform. These references do not imply an official partnership or endorsement.
+
+## Editions
+
+- LITE — FREE ACCESS: planned free access to more than 1,000 visual identity combinations for personal and commercial projects, subject to AXFRA terms.
+- PLUS — ADVANCED ACCESS: advanced access and additional design functionality. Pricing and availability have not been specified.
+
+## Creative privacy and usage rights
+
+The tool is designed to construct prompts locally in the browser without storing users' creative prompts or compositions on AXFRA servers. Pre-launch registration data is handled separately.
+
+Prompts may be used for personal and commercial creative projects according to the published terms. Sale or resale of prompts obtained through the platform requires express authorization from ALARSI. External generation services have their own terms and costs.
+
+The original AXFRA system and its components, including VQS, are developed by ALARSI. © 2026 ALARSI. All rights reserved.
+
+Technology licensing, distribution and reseller inquiries: info@alarsi.com.
+
+## Official resources
+
+- [AXFRA MODEL CREATE](https://axfra.com/modelcreate/): official product presentation, editions, pre-launch registration and usage terms.
+- [MODEL CREATE Gallery](https://axfra.com/modelcreate/gallery.html): editorial examples of AI-generated visual identities.
+- [AXFRA Research](https://axfra.com/modelcreate/research.html): semantic anchoring and visual quality research; currently under development.
+- [AXFRA](https://axfra.com/): official brand website.
+- [ALARSI](https://alarsi.com/): technology developer.
+
+## Optional
+
+- [AXFRA Composer](https://axfra.com/composer/): visual composition tools.
+- [AXFRA Motion](https://axfra.com/motion/): motion-related creative tools.
+- [AXFRA Cover Flow](https://axfra.com/coverflow/): visual gallery experience.
+- [MODEL CREATE Sitemap](https://axfra.com/modelcreate/sitemap.xml): public page and image discovery.
