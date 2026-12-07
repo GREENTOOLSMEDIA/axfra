@@ -1,3 +1,1 @@
-// Set a real HTTPS registration endpoint before publishing an active form.
-// It must accept POST JSON {email, consent, source} and return a successful HTTP status only after persistence.
-window.AXFRA_REGISTER_ENDPOINT = "";
+window.AXFRA_REGISTER_ENDPOINT = 'https://script.google.com/macros/s/AKfycbw3bKP0iAqFWCmPLogPJjJoag6SP_Sw_yNjSxAgF42lIgXFZaOlagHteiE9tbUyQuow/exec';
