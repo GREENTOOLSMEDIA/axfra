@@ -1,0 +1,8 @@
+MODEL CREATE — revisión de prelanzamiento
+Subir la carpeta modelcreate.
+Reemplazar images/alarsi_paulina.png por el PNG propio; el ZIP contiene una simulación anterior.
+Reemplazar los seis SVG provisionales de gallery.js por fotografías definitivas, alternando masculino y femenino.
+Fondo cromático original conservado hasta disponer de fotografías.
+Autoplay activo excepto cuando el dispositivo solicita movimiento reducido; pausa discreta accesible.
+Registro pendiente de endpoint HTTPS real en config.js.
+Condiciones y privacidad propuestas: validar implementación definitiva antes de lanzar.
