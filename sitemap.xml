@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url><loc>https://axfra.com/</loc></url>
   <url><loc>https://axfra.com/apparel.html</loc></url>
   <url><loc>https://axfra.com/camera.html</loc></url>
@@ -13,6 +14,7 @@
   <url><loc>https://axfra.com/tools/</loc></url>
   <url><loc>https://axfra.com/tools/axfra_pose_editor.html</loc></url>
   <url><loc>https://axfra.com/tools/axfra_material_editor.html</loc></url>
+
   <url><loc>https://axfra.com/identities/amina.html</loc></url>
   <url><loc>https://axfra.com/identities/captain-dots.html</loc></url>
   <url><loc>https://axfra.com/identities/conde-alarsi.html</loc></url>
@@ -24,12 +26,14 @@
   <url><loc>https://axfra.com/identities/mira.html</loc></url>
   <url><loc>https://axfra.com/identities/paulina.html</loc></url>
   <url><loc>https://axfra.com/identities/viktoria.html</loc></url>
+
   <url><loc>https://axfra.com/metodologia/ajustar.html</loc></url>
   <url><loc>https://axfra.com/metodologia/clasificar.html</loc></url>
   <url><loc>https://axfra.com/metodologia/estructurar.html</loc></url>
   <url><loc>https://axfra.com/metodologia/observar.html</loc></url>
   <url><loc>https://axfra.com/metodologia/probar.html</loc></url>
   <url><loc>https://axfra.com/metodologia/reutilizar.html</loc></url>
+
   <url><loc>https://axfra.com/demos/axfra_conde_alarsi_demo.html</loc></url>
   <url><loc>https://axfra.com/demos/axfra-mira-demo.html</loc></url>
   <url><loc>https://axfra.com/demos/axfra-house-demo.html</loc></url>
@@ -46,24 +50,56 @@
   <url><loc>https://axfra.com/demos/axfra-nuevas-sensaciones-demo.html</loc></url>
   <url><loc>https://axfra.com/demos/axfra-katefa-demo.html</loc></url>
   <url><loc>https://axfra.com/demos/axfra-magazine-demo.html</loc></url>
+
   <url><loc>https://axfra.com/play/</loc></url>
   <url><loc>https://axfra.com/magazine/</loc></url>
+
   <url>
     <loc>https://axfra.com/motion/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
+
   <url><loc>https://axfra.com/mapa-del-sitio/</loc></url>
   <url><loc>https://axfra.com/composer/</loc></url>
+
   <url>
     <loc>https://axfra.com/detras-del-codigo/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
+
   <url>
     <loc>https://axfra.com/detras-del-codigo/integracion-streaming-hls.html</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
+
+  <!-- AXFRA COVER FLOW -->
+
   <url>
     <loc>https://axfra.com/coverflow/</loc>
     <lastmod>2026-12-04</lastmod>
   </url>
+
+  <url>
+    <loc>https://axfra.com/coverflow/lite/</loc>
+  </url>
+
+  <!-- AXFRA MODEL CREATE -->
+
+  <url>
+    <loc>https://axfra.com/modelcreate/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+
+  <url>
+    <loc>https://axfra.com/modelcreate/gallery.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+
+  <!-- AXFRA RESEARCH AND DEVELOPMENT -->
+
+  <url>
+    <loc>https://axfra.com/modelcreate/research.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+
 </urlset>
