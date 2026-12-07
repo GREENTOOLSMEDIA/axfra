@@ -1,28 +1,23 @@
 <!-- MENU DE CONTENIDO AXFRA -->
+<!-- MENU DE CONTENIDO AXFRA -->
 <nav class="main-menu" role="navigation" aria-label="Menú principal">
   <ul>
     <li><a href="https://axfra.com/">AXFRA</a></li>
-	      <li><a href="https://axfra.com/">Personajes</a></li>
-	  <li><a href="https://axfra.com/">Vestuario</a></li>
 
-  
-
-
-	      <li><a href="https://axfra.com/">Poses</a></li>
-
-      <li><a href="https://axfra.com/">Escenarios</a></li>
-    <li><a href="https://axfra.com/">Iluminacion</a></li>
-        <li class="mobile-only">
+    <li>
+      <a href="https://axfra.com/modelcreate/" class="model-create">
+        MODEL CREATE
+      </a>
     </li>
-    
-  
 
-    <li><a href="https://axfra.com/">Animacion</a></li>
-
-
-
+    <li><a href="https://axfra.com/">Personajes</a></li>
+    <li><a href="https://axfra.com/">Vestuario</a></li>
+    <li><a href="https://axfra.com/">Poses</a></li>
+    <li><a href="https://axfra.com/">Escenarios</a></li>
+    <li><a href="https://axfra.com/">Iluminación</a></li>
+    <li class="mobile-only"></li>
+    <li><a href="https://axfra.com/">Animación</a></li>
     <li><a href="https://axfra.com/">CONTACTO</a></li>
-
   </ul>
 </nav>
 
@@ -154,6 +149,12 @@
   /* evitar desbordes horizontales */
   .main-menu ul > li { flex-shrink: 1; min-width: 0; }
   .main-menu a { min-width: 0; }
+}
+	/* AXFRA MODEL CREATE */
+.main-menu a.model-create:not(.active) {
+  color: #65e7ef;
+  font-weight: 300;
+  letter-spacing: 0.04em;
 }
 
 </style>
