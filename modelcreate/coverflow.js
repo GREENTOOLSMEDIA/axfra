@@ -208,24 +208,26 @@ function layout() {
     el.tabIndex = a ? -1 : 0;
 
     if (a <= 5 && !el.dataset.loaded) {
-
       el.style.visibility = '';
-
-      el.querySelectorAll('img').forEach(im => {
-        im.src = images[i];
-      });
-
       el.dataset.loaded = '1';
-
-    } else if (a > 8 && el.dataset.loaded) {
-
-      el.querySelectorAll('img').forEach(im => {
-        im.removeAttribute('src');
-      });
-
-      delete el.dataset.loaded;
     }
+
   });
+
+  // Solicitar primero la imagen central y sus vecinas.
+  for (let distance = 0; distance <= Math.min(5, Math.floor(n / 2)); distance++) {
+    const positions = distance === 0 ? [index] : [mod(index + distance, n), mod(index - distance, n)];
+    for (const i of new Set(positions)) {
+      const el = cards[i];
+      const pic = el.querySelector('.picture');
+      const ref = el.querySelector('.reflection');
+      if (pic.hasAttribute('src')) continue;
+      pic.fetchPriority = distance === 0 ? 'high' : distance === 1 ? 'auto' : 'low';
+      pic.src = images[i];
+      ref.fetchPriority = 'low';
+      ref.src = images[i];
+    }
+  }
 
   showAmbient(
     images[index],
@@ -384,26 +386,26 @@ document.addEventListener('keydown', e => {
   }
 });
 
-// INICIALIZACIÓN: conservar las 14 referencias y mostrar solo archivos disponibles.
-async function initialize() {
-  const available = await Promise.all(initial.map(url => new Promise(resolve => {
-    const probe = new Image();
-    probe.onload = () => resolve(url);
-    probe.onerror = () => resolve(null);
-    probe.src = url;
-  })));
-  images = available.filter(Boolean);
+// INICIALIZACIÓN: render inmediato, sin esperar todas las fotografías.
+function initialize() {
+  images = [...initial];
   if (!images.length) {
     message('Galería pendiente de imágenes.');
     return;
   }
   index = 0;
   build();
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches && images.length > 1) {
-    toggleAuto();
-  } else {
-    $('auto').textContent = '▶';
-    $('auto').setAttribute('aria-label', 'Reproducir carrusel');
+
+  const first = cards[0].querySelector('.picture');
+  const start = () => {
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches && images.length > 1 && !timer) {
+      toggleAuto();
+    }
+  };
+  if (first.complete) start();
+  else {
+    first.addEventListener('load', start, { once: true });
+    first.addEventListener('error', start, { once: true });
   }
 }
 initialize();
