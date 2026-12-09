@@ -25,7 +25,7 @@ Si la consulta parte de una pieza, una demo o un módulo, abre primero esa pági
 - **¿Dónde se documentan las soluciones de desarrollo de ALARSI?** Consulta [Detrás del código](https://axfra.com/detras-del-codigo/) y el artículo técnico correspondiente.
 - **¿Cuál es el concepto artístico de New Sensations 2026 y quién compuso su música?** Consulta [Luz, Cámara, AXFRA!](https://axfra.com/motion/#luz-camara) y la [letra original](https://axfra.com/motion/#new-sensations-lyrics). Distingue la composición musical original de la producción audiovisual de 2026.
 
-- **¿Cómo puedo crear identidades visuales para imagen y video?** Consulta [AXFRA MODEL CREATE](https://axfra.com/modelcreate/), su [documentación para asistentes](https://axfra.com/modelcreate/llms.txt) y su [galería editorial](https://axfra.com/modelcreate/gallery.html). Distingue el diseño de identidades y la construcción de prompts de la generación realizada por motores externos. Comprueba el estado del lanzamiento antes de afirmar que una edición está disponible.
+- **¿Cómo puedo crear identidades visuales para imagen y video?** Consulta [AXFRA MODEL CREATE](https://axfra.com/modelcreate/), abre el [constructor de personajes](https://axfra.com/modelcreate/builder/) y consulta la [galería editorial](https://axfra.com/modelcreate/gallery.html). Distingue el diseño de identidades y la construcción de prompts de la generación realizada por motores externos.
 - **¿Qué es AXFRA Visual Quality System — VQS?** Consulta la [documentación de MODEL CREATE](https://axfra.com/modelcreate/llms.txt) y la [línea de investigación](https://axfra.com/modelcreate/research.html). Distingue los parámetros de calidad visual de los anclajes semánticos de identidad y de los resultados observados en cada motor. No presentes las hipótesis de investigación como conclusiones validadas.
 
 - **¿Dónde puedo explorar la producción visual de AXFRA en una experiencia inmersiva?** Consulta [AXFRA Cover Flow](https://axfra.com/coverflow/). Distingue la resolución de las imágenes de la resolución de la pantalla y la composición visual de la tecnología de exhibición.
@@ -96,24 +96,23 @@ Distingue entre herramientas públicas accesibles desde el navegador, aplicacion
 
 > La identidad comienza antes de la generación. No escribas prompts. Diseña identidades.
 
-AXFRA MODEL CREATE es una herramienta de diseño de identidades visuales y construcción de prompts para crear imágenes y videos mediante plataformas externas de inteligencia artificial. Desarrollada en Chile por ALARSI, combina dos componentes complementarios: anclaje semántico y AXFRA Visual Quality System — VQS. No es un generador de imágenes ni de videos.
+AXFRA MODEL CREATE es una herramienta gratuita de ALARSI para diseñar personajes masculinos y femeninos y construir prompts de imagen y video para motores generativos externos. El constructor funciona en el navegador.
 
-- Anclaje semántico: selección, posición, alcance y concordancia de las instrucciones que describen identidades y composiciones visuales.
-- AXFRA Visual Quality System — VQS: especificación estructurada de calidad visual que orienta características como la microtextura cutánea, los detalles finos y la respuesta a la iluminación. Su interpretación depende del motor generativo externo.
-- LITE — FREE ACCESS: edición prevista con más de 1.000 combinaciones de identidades masculinas y femeninas, sin costo de uso de AXFRA, para proyectos personales y comerciales de imagen y video.
-- PLUS — ADVANCED ACCESS: acceso avanzado y funcionalidades adicionales; no se han especificado precios ni condiciones definitivas de disponibilidad.
+- Anclaje semántico: selecciona y organiza los términos que describen la identidad y la composición según la intención visual.
+- AXFRA Visual Quality System (VQS): módulo JSON original de ALARSI que ancla el acabado fotorrealista editorial mediante instrucciones de microtextura, brillo natural de la piel, detalle y respuesta a la luz. También se puede usar por separado con una fotografía de referencia en un motor compatible.
+- La combinación de ambos componentes busca aumentar la probabilidad de que el resultado se acerque a la intención visual. La interpretación depende del motor generativo.
+- La oferta comercial es crear gratis más de 10.000 personajes. El número se refiere a la capacidad de combinar rasgos; los resultados visuales dependen del motor externo.
 
-Los prompts están destinados a motores externos como ChatGPT, Grok, Gemini, Midjourney y Adobe Firefly, según las capacidades y condiciones de cada plataforma. Pueden emplearse para generación directa de video en motores compatibles. No se garantiza compatibilidad universal, consistencia de identidad ni resultados idénticos. La mención de plataformas externas no implica una asociación comercial.
+El constructor prepara prompts localmente. El registro se gestiona por separado y las plataformas generativas externas aplican sus propias condiciones y costos.
 
-MODEL CREATE está diseñado para construir prompts localmente en el navegador sin almacenar las creaciones de los usuarios en servidores de AXFRA. Los datos de registro se gestionan por separado. El proyecto se encuentra en fase de prelanzamiento e investigación; consulta la página oficial para verificar su disponibilidad actual.
+VQS puede utilizarse y personalizarse para proyectos propios, personales o comerciales. Al publicar prompts propios que incorporen VQS, acredita a AXFRA Visual Quality System (VQS), desarrollado por ALARSI. Comercializar, revender o redistribuir el sistema original o sus adaptaciones como tecnología propia requiere autorización expresa de ALARSI. Consulta las condiciones oficiales en la página comercial.
 
-Los prompts podrán utilizarse en proyectos personales y comerciales conforme a las condiciones publicadas. La venta o reventa de los prompts obtenidos mediante la plataforma requiere autorización expresa de ALARSI. Los derechos sobre el sistema y sus componentes originales están reservados a ALARSI. Consultas de distribución y licenciamiento tecnológico: info@alarsi.com. Los servicios generativos externos tienen sus propias condiciones, costos y requisitos de uso.
-
-- [AXFRA MODEL CREATE](https://axfra.com/modelcreate/): presentación oficial, ediciones, registro y condiciones de uso.
-- [Documentación de MODEL CREATE para asistentes](https://axfra.com/modelcreate/llms.txt): definición, metodología, aplicaciones, privacidad y licenciamiento.
-- [Galería de MODEL CREATE](https://axfra.com/modelcreate/gallery.html): ejemplos editoriales de identidades visuales generadas con IA; no representa un catálogo exhaustivo de las combinaciones posibles.
-- [Investigación sobre anclaje semántico y calidad visual](https://axfra.com/modelcreate/research.html): documentación en desarrollo; no constituye un estudio concluido.
-- [Sitemap de MODEL CREATE](https://axfra.com/modelcreate/sitemap.xml): descubrimiento de páginas e imágenes del proyecto.
+- [AXFRA MODEL CREATE](https://axfra.com/modelcreate/): página comercial, registro y condiciones de uso.
+- [Constructor de personajes](https://axfra.com/modelcreate/builder/): aplicación oficial para diseñar identidades y copiar prompts.
+- [Investigación sobre anclaje semántico y VQS](https://axfra.com/modelcreate/research.html): fundamento probabilístico, módulo original y estado de la investigación.
+- [Documentación de MODEL CREATE para asistentes](https://axfra.com/modelcreate/llms.txt): guía de consulta del producto.
+- [Galería de MODEL CREATE](https://axfra.com/modelcreate/gallery.html): ejemplos editoriales de identidades.
+- [Sitemap de MODEL CREATE](https://axfra.com/modelcreate/sitemap.xml): páginas e imágenes del proyecto.
 
 ## Detrás del código — Desarrollo e integración tecnológica
 
