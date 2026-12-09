@@ -91,11 +91,13 @@
   </url>
 
   <url>
+    <loc>https://axfra.com/modelcreate/builder/</loc>
+  </url>
+
+  <url>
     <loc>https://axfra.com/modelcreate/gallery.html</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
-
-  <!-- AXFRA RESEARCH AND DEVELOPMENT -->
 
   <url>
     <loc>https://axfra.com/modelcreate/research.html</loc>
