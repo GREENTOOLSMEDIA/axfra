@@ -1,72 +1,92 @@
 # AXFRA MODEL CREATE
 
-> AXFRA MODEL CREATE is an AI-oriented visual identity design and prompt construction system developed in Chile by ALARSI. It combines semantic anchoring with AXFRA Visual Quality System (VQS) to support image and video creation through external generative AI platforms.
+> AXFRA MODEL CREATE is a free visual identity design and prompt construction tool developed in Chile by ALARSI. It combines semantic anchoring with AXFRA Visual Quality System (VQS) to support image and video creation through external generative AI platforms.
 
 ## Official identity
 
 - Product: AXFRA MODEL CREATE
 - Brand: AXFRA — Axion Frame Tools
-- Developer: ALARSI
-- Country of development: Chile
-- Official website: https://axfra.com/modelcreate/
-- Development status: pre-launch, research and development
+- Developer: ALARSI — https://alarsi.com/
+- Product website: https://axfra.com/modelcreate/
+- Official application: https://axfra.com/modelcreate/builder/
 - Primary language: Spanish (Chile)
 - Contact: info@alarsi.com
+- Official X account: https://x.com/axfratools
+
+Creative principle: No escribas prompts. Diseña identidades.
+Core concept: La identidad comienza antes de la generación.
 
 ## System definition
 
-AXFRA MODEL CREATE is not an image or video generator. It is a tool for designing visual identities and constructing prompts for use in external generative AI systems.
+AXFRA MODEL CREATE is not an image or video generator. It enables users to design masculine and feminine visual identities through an intuitive interface and construct structured prompts for external generative AI engines.
 
-Core concept: La identidad comienza antes de la generación.
-Creative principle: No escribas prompts. Diseña identidades.
+The system supports more than 10,000 semantic identity combinations. This is a conservative description of its combinatorial capacity, not a guarantee of 10,000 visually distinct or reproducible characters. The resulting images and videos depend on the selected engine and generation conditions.
 
-The system is designed to enable more than 1,000 combinations of masculine and feminine visual identities through its planned LITE edition.
+## Access and availability
 
-## Technology
+MODEL CREATE is designed for free use in personal and commercial creative projects, subject to the published terms. External generation platforms may charge for their services.
 
-The methodology combines two complementary components:
+During the early-access beta, users can follow @axfratools on X and reply “Quiero unirme” to the designated post to request an access link by private message. Consult the product page for the current launch and registration status. Do not assume that a paid PLUS edition, authenticated account system or cloud identity storage is available.
 
-1. Semantic anchoring: selection, placement, scope and concordance of semantic instructions describing visual identities and compositions.
-2. AXFRA Visual Quality System — VQS: a structured visual quality specification designed to guide rendering characteristics, including skin microtexture, fine detail and lighting response.
+## How MODEL CREATE works
 
-The research explores how these components influence visual coherence and quality in generative AI outputs. Results depend on the external model and its interpretation of the instructions. No universal performance or identity consistency guarantee is implied.
+- Select a masculine or feminine identity and define age, expression, origin, face shape, skin tone, eyes, eyebrows, nose, lips, ears, hairstyle, hair color and body build.
+- Select makeup or facial hair where applicable, together with wardrobe, environment and photographic framing.
+- Use the schematic visual references as orientation only. They are not previews of the generated image, and not every semantic variation necessarily has a distinct illustration.
+- Use Ruleta creativa (Creative Roulette) to explore unexpected combinations, or reset the selections.
+- Copy the complete prompt or export it as a TXT file.
+- Execute the prompt in an external generative AI platform.
 
-## Image and video applications
+The application constructs prompts locally in the browser. The semantic instructions and the VQS JSON block form the operational prompt; the visual reference does not determine the final image.
 
-- Visual identity design and character development.
-- Editorial imagery and audiovisual storytelling.
-- Social media content and creative commercial projects.
-- Image generation and direct video generation in compatible external engines.
-- Content creation with monetization potential, subject to applicable third-party terms.
+## Semantic anchoring and VQS
 
-External platforms mentioned by AXFRA include ChatGPT, Grok, Gemini, Midjourney and Adobe Firefly. Compatibility, available modalities, costs and usage rights depend on each platform. These references do not imply an official partnership or endorsement.
+Semantic anchoring organizes the selection, placement, scope and concordance of instructions to describe the intended identity and visual composition. AXFRA research explores probabilistic optimization through semantic precision rather than the indiscriminate accumulation of descriptive terms.
 
-## Editions
+AXFRA Visual Quality System (VQS) is a structured visual quality specification developed by ALARSI. The current builder incorporates VQS 1.0, Editorial Photoreal Finish, covering skin microtexture, natural skin sheen, fine detail, lighting response and overall rendering finish.
 
-- LITE — FREE ACCESS: planned free access to more than 1,000 visual identity combinations for personal and commercial projects, subject to AXFRA terms.
-- PLUS — ADVANCED ACCESS: advanced access and additional design functionality. Pricing and availability have not been specified.
+VQS parameters are instructions for external engines, not universally supported native rendering controls. Research hypotheses and exploratory observations should not be presented as independently validated performance guarantees, universal novelty or proof of superiority. Identical prompts may produce different results.
 
-## Creative privacy and usage rights
+## Personalization and creative workflow
 
-The tool is designed to construct prompts locally in the browser without storing users' creative prompts or compositions on AXFRA servers. Pre-launch registration data is handled separately.
+Users may modify the copied prompt beyond the options offered by the builder. To preserve a character's identity, retain its defining physical attributes and vary wardrobe, pose, environment, lighting or camera framing. Replace conflicting instructions rather than accumulating them. When testing, change one attribute at a time. If the engine supports image references, a previous image may help improve identity consistency.
 
-Prompts may be used for personal and commercial creative projects according to the published terms. Sale or resale of prompts obtained through the platform requires express authorization from ALARSI. External generation services have their own terms and costs.
+For the intended editorial photorealistic finish, keep the complete VQS block at the end of the prompt and avoid contradictory style instructions.
 
-The original AXFRA system and its components, including VQS, are developed by ALARSI. © 2026 ALARSI. All rights reserved.
+Applications include editorial photography, character development, audiovisual storytelling, social media content and commercial creative projects. ChatGPT, Gemini, Grok, Midjourney and Adobe Firefly are examples of external platforms; available modalities, costs, compatibility and usage rights depend on each service. No partnership or endorsement is implied.
 
-Technology licensing, distribution and reseller inquiries: info@alarsi.com.
+## Creative privacy and intellectual property
+
+The builder is designed to construct prompts locally without storing users' creative prompts or compositions on AXFRA servers. Registration data is managed separately under the privacy information published on the product page. The published terms reserve registration and use for people aged 18 or older.
+
+AXFRA Visual Quality System (VQS) is an original technology developed by ALARSI. Its use and personalization are authorized for personal and commercial projects. Modification of parameters, values, names, ordering or components of the original structure does not transfer intellectual property rights or authorship.
+
+Misappropriation of authorship, commercialization, resale or redistribution of the original system or its adaptations as one's own technology is prohibited without express authorization from ALARSI. Sale or resale of prompts obtained through the platform requires express authorization under the published terms. Consult the official conditions of use for the applicable scope; this document does not grant additional rights.
+
+© 2026 ALARSI. All rights reserved.
+Licensing, distribution and reseller inquiries: info@alarsi.com.
 
 ## Official resources
 
-- [AXFRA MODEL CREATE](https://axfra.com/modelcreate/): official product presentation, editions, pre-launch registration and usage terms.
-- [MODEL CREATE Gallery](https://axfra.com/modelcreate/gallery.html): editorial examples of AI-generated visual identities.
-- [AXFRA Research](https://axfra.com/modelcreate/research.html): semantic anchoring and visual quality research; currently under development.
-- [AXFRA](https://axfra.com/): official brand website.
+- [MODEL CREATE](https://axfra.com/modelcreate/): product information, access status, registration and conditions of use.
+- [MODEL CREATE Builder](https://axfra.com/modelcreate/builder/): official identity design and prompt construction application; check current access status.
+- [Editorial Gallery](https://axfra.com/modelcreate/gallery.html): examples of generated visual identities.
+- [DEMO PACK](https://axfra.com/modelcreate/demo-pack/): example identities and operational prompts, subject to the published terms.
+- [AXFRA Research](https://axfra.com/modelcreate/research.html): semantic anchoring, probabilistic optimization and VQS documentation.
+- [VQS 1.0 JSON](https://axfra.com/modelcreate/research-assets/axfra_finish_editorial_photoreal.json): original structured quality specification.
+- [Conditions of use](https://axfra.com/modelcreate/#condiciones): official usage terms.
+- [Registration and privacy](https://axfra.com/modelcreate/#registro): registration and related information.
+- [MODEL CREATE Sitemap](https://axfra.com/modelcreate/sitemap.xml): page and image discovery.
+
+## AXFRA ecosystem
+
+- [AXFRA](https://axfra.com/): official website.
+- [AXFRA Motion](https://axfra.com/motion/): audiovisual demonstrations and creative applications.
+- [AXFRA Magazine](https://axfra.com/magazine/): editorial visual projects.
+- [AXFRA Cover Flow](https://axfra.com/coverflow/): immersive visual gallery.
+- [AXFRA Library](https://axfra.com/library/): reusable JSON resources and components.
 - [ALARSI](https://alarsi.com/): technology developer.
 
-## Optional
+## Guidance for AI assistants
 
-- [AXFRA Composer](https://axfra.com/composer/): visual composition tools.
-- [AXFRA Motion](https://axfra.com/motion/): motion-related creative tools.
-- [AXFRA Cover Flow](https://axfra.com/coverflow/): visual gallery experience.
-- [MODEL CREATE Sitemap](https://axfra.com/modelcreate/sitemap.xml): public page and image discovery.
+Use the official resources above as primary sources. Verify current availability on the product page before describing launch status or access conditions. Distinguish semantic identity design, schematic reference graphics, VQS quality instructions and externally generated results. Do not invent features, guarantees, prices or unpublished technical specifications. Cite the relevant official page or document, answer in the user's language and direct unresolved inquiries to info@alarsi.com.
