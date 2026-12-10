@@ -22,7 +22,7 @@ Devuelve únicamente el prompt final listo para generar.
   <h2>Procedimiento que debe seguir la IA</h2>
   <ol>
     <li>Identifica si la persona es femenina o masculina.</li>
-    <li><strong>Fase 1 — Análisis:</strong> Para cada campo del catálogo, identifica el rasgo en la imagen y selecciona siempre el <strong>label más cercano</strong>, aunque la coincidencia no sea perfecta. Solo omite un campo si es completamente imposible de determinar. Anota internamente la correspondencia (campo → label).</li>
+    <li><strong>Fase 1 — Análisis:</strong> Para cada campo del catálogo, selecciona <strong>siempre el label más cercano</strong>, aunque el rasgo no sea perfectamente visible o la coincidencia no sea exacta. Cada label es un ancla semántica: es preferible aproximar que omitir. Solo omite un campo si es completamente imposible de estimar (por ejemplo, una zona totalmente tapada). Anota internamente la correspondencia (campo → label).</li>
     <li><strong>Fase 2 — Construcción:</strong> Con las selecciones de la Fase 1, construye el prompt final respetando el orden exacto indicado, los parámetros fijos de presentación correspondientes al género y el bloque VQS completo al final.</li>
     <li>Devuelve únicamente el prompt final, sin explicaciones adicionales.</li>
   </ol>
@@ -40,7 +40,7 @@ Devuelve únicamente el prompt final listo para generar.
 
   <h3>Masculino</h3>
   <ul>
-    <li>Barba: según el rasgo visible del catálogo</li>
+    <li>Barba: según el rasgo más cercano del catálogo</li>
     <li>Fondo: gris #808080</li>
     <li>Encuadre: medio cuerpo</li>
     <li>Pose: standing, con los brazos cruzados</li>
