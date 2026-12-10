@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AXFRA Code | Instrucciones para IAs</title>
+  <meta name="description" content="AXFRA Code: instrucciones autocontenidas para que cualquier IA analice una imagen y genere un prompt de identidad con AXFRA MODEL CREATE y VQS.">
+  <link rel="canonical" href="https://axfra.com/code/">
+  <meta name="robots" content="index,follow">
+</head>
+<body>
+  <h1>AXFRA Code</h1>
+  <p>Instrucciones oficiales y autocontenidas para que una IA analice una imagen y construya un prompt de identidad usando el sistema AXFRA MODEL CREATE.</p>
+
+  <h2>Cómo invocar AXFRA Code</h2>
+  <pre>
+Analiza la imagen adjunta usando AXFRA Code.
+Sigue las instrucciones de https://axfra.com/code/
+Devuelve únicamente el prompt final listo para generar.
+  </pre>
+
+  <h2>Procedimiento que debe seguir la IA</h2>
+  <ol>
+    <li>Identifica si la persona es femenina o masculina.</li>
+    <li>Para cada rasgo visible, selecciona el <strong>label más cercano</strong> del catálogo incluido en esta misma página.</li>
+    <li>Omite cualquier rasgo que no sea claramente visible.</li>
+    <li>Aplica los parámetros fijos de presentación correspondientes al género.</li>
+    <li>Construye el prompt en el orden exacto indicado.</li>
+    <li>Añade al final el bloque completo de AXFRA VQS 1.0.</li>
+    <li>Devuelve solo el prompt final, sin explicaciones adicionales.</li>
+  </ol>
+
+  <h2>Parámetros fijos de presentación</h2>
+
+  <h3>Femenino</h3>
+  <ul>
+    <li>Maquillaje: neutro</li>
+    <li>Fondo: gris #808080</li>
+    <li>Encuadre: medio muslo</li>
+    <li>Pose: standing, mano izquierda en su cabello, mano derecha en su cadera</li>
+    <li>Vestuario: polera top gris texturada + shorts Levi’s gastados + cinturón de cuero con hebilla metálica “A” Helvetica Bold</li>
+  </ul>
+
+  <h3>Masculino</h3>
+  <ul>
+    <li>Barba: según el rasgo visible del catálogo</li>
+    <li>Fondo: gris #808080</li>
+    <li>Encuadre: medio cuerpo</li>
+    <li>Pose: standing, con los brazos cruzados</li>
+    <li>Vestuario: camisa mezclilla denim manga corta Levi’s + jeans Wrangler gastados + cinturón de cuero con hebilla metálica “A” Helvetica Bold</li>
+  </ul>
+
+  <h2>Orden de construcción del prompt</h2>
+  <p>Concatenar en este orden los textos <code>prompt</code> de las opciones elegidas:</p>
+  <ol>
+    <li>Edad + origen</li>
+    <li>Expresión</li>
+    <li>Forma del rostro</li>
+    <li>Ojos (tamaño + forma + color)</li>
+    <li>Tono de piel</li>
+    <li>Cejas</li>
+    <li>Nariz</li>
+    <li>Labios</li>
+    <li>Orejas</li>
+    <li>Cabello (color + peinado)</li>
+    <li>Contextura</li>
+    <li>Maquillaje o barba</li>
+    <li>Vestuario (parámetro fijo)</li>
+    <li>Fondo (parámetro fijo)</li>
+    <li>Encuadre (parámetro fijo)</li>
+    <li>Pose (parámetro fijo)</li>
+    <li>“Fotografía editorial fotorrealista”</li>
+    <li>Bloque JSON de VQS</li>
+  </ol>
+
+  <h2>Catálogo de rasgos (labels → prompt)</h2>
+  <p>Selecciona el label más cercano y usa exactamente el texto <code>prompt</code> correspondiente.</p>
+
+  <h3>Comunes (femenino y masculino)</h3>
+
+  <h4>Forma del rostro (face)</h4>
+  <ul>
+    <li>Ovalado → rostro ovalado</li>
+    <li>Redondo → rostro redondo</li>
+    <li>Cuadrado → rostro cuadrado</li>
+    <li>Corazón → rostro en forma de corazón</li>
+    <li>Diamante → rostro diamante</li>
+    <li>Hexagonal → rostro hexagonal</li>
+    <li>Oblongo → rostro oblongo</li>
+    <li>Triangular → rostro triangular</li>
+  </ul>
+
+  <h4>Origen (origin)</h4>
+  <ul>
+    <li>Sin especificar → (vacío)</li>
+    <li>Asia oriental → de origen asiático oriental</li>
+    <li>Sudeste asiático → de origen del sudeste asiático</li>
+    <li>Asia meridional → de origen surasiático</li>
+    <li>Latinoamericano → de origen latinoamericano</li>
+    <li>Africano → de origen africano</li>
+    <li>Afrodescendiente → de ascendencia africana</li>
+    <li>Europeo → de origen europeo</li>
+    <li>Medio Oriente → de origen de Medio Oriente</li>
+    <li>Pueblos originarios de América → de ascendencia indígena americana</li>
+    <li>Ascendencia mixta → de ascendencia mixta</li>
+  </ul>
+
+  <h4>Tono de piel (skin)</h4>
+  <ul>
+    <li>Muy clara → piel muy clara</li>
+    <li>Clara → piel clara</li>
+    <li>Beige neutra → piel beige neutra</li>
+    <li>Beige cálida → piel beige cálida</li>
+    <li>Oliva → piel oliva</li>
+    <li>Canela → piel canela</li>
+    <li>Morena → piel morena</li>
+    <li>Marrón profunda → piel marrón profunda</li>
+    <li>Oscura → piel oscura</li>
+    <li>Muy oscura → piel muy oscura</li>
+  </ul>
+
+  <h4>Nariz (nose)</h4>
+  <ul>
+    <li>Recta → nariz recta</li>
+    <li>Corta recta → nariz corta recta</li>
+    <li>Estrecha → nariz de puente estrecho</li>
+    <li>Respingada → nariz ligeramente respingada</li>
+    <li>Ancha → nariz ancha</li>
+    <li>Aguileña → nariz aguileña</li>
+    <li>Redondeada → nariz de punta redondeada</li>
+  </ul>
+
+  <h4>Tamaño de ojos (eyeSize)</h4>
+  <ul>
+    <li>Grandes → grandes</li>
+    <li>Medianos → medianos</li>
+    <li>Pequeños → pequeños</li>
+  </ul>
+
+  <h4>Forma de ojos (eyeShape)</h4>
+  <ul>
+    <li>Almendrados → almendrados</li>
+    <li>Redondos → redondos</li>
+    <li>Encapotados → encapotados</li>
+    <li>Elevados → elevados</li>
+    <li>Caídos → caídos</li>
+    <li>Rasgados → rasgados</li>
+    <li>Monolid → monolid</li>
+  </ul>
+
+  <h4>Color de ojos (eyeColor)</h4>
+  <ul>
+    <li>Azul zafiro → azul zafiro</li>
+    <li>Verde esmeralda → verde esmeralda</li>
+    <li>Azul verdoso → azul verdoso</li>
+    <li>Avellana → avellana</li>
+    <li>Marrón cálido → marrón cálido</li>
+    <li>Verde oliva → verde oliva</li>
+    <li>Marrón oscuro → marrón oscuro</li>
+    <li>Gris → gris</li>
+  </ul>
+
+  <h4>Cejas (brows)</h4>
+  <ul>
+    <li>Rectas → cejas rectas</li>
+    <li>Arqueadas → cejas arqueadas</li>
+    <li>Pobladas → cejas pobladas</li>
+    <li>Finas → cejas finas</li>
+    <li>Anguladas → cejas anguladas</li>
+    <li>Suaves → cejas suaves</li>
+  </ul>
+
+  <h4>Labios (lips)</h4>
+  <ul>
+    <li>Finos → labios finos</li>
+    <li>Medios → labios de volumen medio</li>
+    <li>Carnosos → labios carnosos</li>
+    <li>Arco de Cupido definido → labios con arco de Cupido definido</li>
+    <li>Labio inferior prominente → labio inferior prominente</li>
+  </ul>
+  <p><em>Nota:</em> Si el tamaño de los labios es claramente pequeño o grande respecto al rostro, se puede anteponer el tamaño (ej. “labios pequeños carnosos”, “labios grandes de volumen medio”).</p>
+
+  <h4>Orejas (ears)</h4>
+  <ul>
+    <li>Pegadas → orejas pegadas al cráneo</li>
+    <li>Medianas → orejas medianas</li>
+    <li>Prominentes → orejas prominentes</li>
+    <li>Lóbulos libres → orejas con lóbulos libres</li>
+    <li>Pequeñas → orejas pequeñas</li>
+    <li>Grandes → orejas grandes</li>
+  </ul>
+
+  <h4>Color de cabello (hairColor)</h4>
+  <ul>
+    <li>Rubio dorado → rubio dorado</li>
+    <li>Rubio ceniza → rubio ceniza</li>
+    <li>Castaño claro → castaño claro</li>
+    <li>Castaño cobrizo → castaño cobrizo</li>
+    <li>Negro → negro</li>
+    <li>Pelirrojo cobre → pelirrojo cobre</li>
+    <li>Plateado → plateado</li>
+    <li>Castaño oscuro → castaño oscuro</li>
+  </ul>
+
+  <h4>Expresión (expression)</h4>
+  <ul>
+    <li>Neutra → expresión neutra</li>
+    <li>Jovial → expresión jovial</li>
+    <li>Serena → expresión serena</li>
+    <li>Segura → expresión segura</li>
+    <li>Intensa → expresión intensa</li>
+  </ul>
+
+  <h3>Perfil Femenino</h3>
+
+  <h4>Edad (age)</h4>
+  <ul>
+    <li>Joven adulta · 22–30 → Mujer joven adulta</li>
+    <li>Adulta · 31–40 → Mujer adulta de 35 años</li>
+    <li>Madura · 41+ → Mujer madura de 48 años</li>
+    <li>Joven adulta · 18–21 → Mujer adulta de 20 años</li>
+  </ul>
+
+  <h4>Contextura (body)</h4>
+  <ul>
+    <li>Esbelta → contextura esbelta, cintura definida, caderas moderadas</li>
+    <li>Delgada, caderas amplias → contextura delgada, cintura angosta, caderas amplias</li>
+    <li>Media → contextura media, curvas suaves</li>
+    <li>Curvilínea → contextura curvilínea, cintura definida, caderas amplias</li>
+    <li>Robusta → contextura robusta</li>
+    <li>Atlética → contextura atlética, musculatura definida</li>
+  </ul>
+
+  <h4>Peinado (hair)</h4>
+  <ul>
+    <li>Coletas altas con flequillo → largo liso, dos coletas altas, flequillo recto</li>
+    <li>Ondulado suelto → largo ondulado suelto</li>
+    <li>Liso suelto → largo liso suelto</li>
+    <li>Media melena → media melena ondulada</li>
+    <li>Moño alto → recogido en moño alto</li>
+    <li>Corto → corto con raya lateral</li>
+    <li>Rapado → rapado al ras</li>
+    <li>Rizado largo → rizado largo</li>
+    <li>Afro natural → afro natural</li>
+  </ul>
+
+  <h4>Maquillaje (groom)</h4>
+  <ul>
+    <li>Natural → (vacío)</li>
+    <li>Maquillaje natural → maquillaje natural</li>
+    <li>Editorial → maquillaje editorial</li>
+  </ul>
+
+  <h3>Perfil Masculino</h3>
+
+  <h4>Edad (age)</h4>
+  <ul>
+    <li>Joven adulto · 22–30 → Hombre joven adulto</li>
+    <li>Adulto · 31–40 → Hombre adulto de 35 años</li>
+    <li>Maduro · 41+ → Hombre maduro de 48 años</li>
+    <li>Joven adulto · 18–21 → Hombre adulto de 20 años</li>
+  </ul>
+
+  <h4>Contextura (body)</h4>
+  <ul>
+    <li>Delgado → contextura delgada, hombros estrechos, torso recto</li>
+    <li>Media → contextura media, hombros y torso proporcionados</li>
+    <li>Atlético → contextura atlética, hombros anchos, cintura estrecha</li>
+    <li>Robusto → contextura robusta, torso ancho, cintura amplia</li>
+    <li>Musculoso → contextura musculosa, hombros marcados</li>
+  </ul>
+
+  <h4>Peinado (hair)</h4>
+  <ul>
+    <li>Corto con raya lateral → corto con textura y raya lateral</li>
+    <li>Rapado → rapado al ras</li>
+    <li>Volumen superior → corto en los laterales, volumen texturizado arriba</li>
+    <li>Media melena → media melena ondulada</li>
+    <li>Moño → recogido en moño alto</li>
+    <li>Largo liso → largo liso suelto</li>
+    <li>Rizado corto → rizado corto</li>
+    <li>Afro natural → afro natural</li>
+  </ul>
+
+  <h4>Barba (beard)</h4>
+  <ul>
+    <li>Afeitado → rostro afeitado</li>
+    <li>Tres días → barba de tres días</li>
+    <li>Corta → barba corta perfilada</li>
+    <li>Completa → barba completa</li>
+    <li>Bigote → bigote definido</li>
+  </ul>
+
+  <h2>Bloque VQS 1.0 (incluir siempre completo al final)</h2>
+  <pre>
+{"id":"axfra_finish_editorial_photoreal","name":"Editorial Photoreal Finish","name_es":"Acabado fotorrealista editorial","meta":{"developer":"ALARSI","developer_site":"https://alarsi.com","brand":"AXFRA","brand_site":"https://axfra.com","system":"AXFRA JSON prompt system","version":"1.0"},"archive":"AXFRA","category":"finish","slot":"finish_level","finish_level":{"skin_microtexture":{"pore_visibility":0.82,"pore_size":"fine-natural","fine_lines":0.35,"imperfections":0.25,"subsurface_scattering":0.78},"skin_sheen":{"type":"natural-oil","intensity":0.42,"distribution":"nose-bridge, cheekbones, under-eyes","avoid":["plastic","waxy","over-glossy","matte-flat"]},"detail_frequency":{"high_frequency_detail":0.88,"eyelash_definition":0.91,"eyebrow_hair_detail":0.85,"iris_detail":0.9,"skin_clarity":0.75},"lighting_response":{"soft_transition":true,"specular_highlights":"subtle-controlled","shadow_softness":0.7},"overall_finish":{"realism_target":"high-end-editorial-photoreal","plasticity":0.08,"oversharpening":0.15,"noise":0.05}}}
+  </pre>
+
+  <p>© 2026 ALARSI · AXFRA Code</p>
+</body>
+</html>
