@@ -22,12 +22,9 @@ Devuelve únicamente el prompt final listo para generar.
   <h2>Procedimiento que debe seguir la IA</h2>
   <ol>
     <li>Identifica si la persona es femenina o masculina.</li>
-    <li>Para cada rasgo visible, selecciona el <strong>label más cercano</strong> del catálogo incluido en esta misma página.</li>
-    <li>Omite cualquier rasgo que no sea claramente visible.</li>
-    <li>Aplica los parámetros fijos de presentación correspondientes al género.</li>
-    <li>Construye el prompt en el orden exacto indicado.</li>
-    <li>Añade al final el bloque completo de AXFRA VQS 1.0.</li>
-    <li>Devuelve solo el prompt final, sin explicaciones adicionales.</li>
+    <li><strong>Fase 1 — Análisis:</strong> Para cada campo del catálogo, identifica el rasgo en la imagen y selecciona siempre el <strong>label más cercano</strong>, aunque la coincidencia no sea perfecta. Solo omite un campo si es completamente imposible de determinar. Anota internamente la correspondencia (campo → label).</li>
+    <li><strong>Fase 2 — Construcción:</strong> Con las selecciones de la Fase 1, construye el prompt final respetando el orden exacto indicado, los parámetros fijos de presentación correspondientes al género y el bloque VQS completo al final.</li>
+    <li>Devuelve únicamente el prompt final, sin explicaciones adicionales.</li>
   </ol>
 
   <h2>Parámetros fijos de presentación</h2>
