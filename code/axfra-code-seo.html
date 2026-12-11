@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <title>Imagen a prompt de personaje con IA | AXFRA Code</title>
+  <meta name="description" content="Convierte una foto en un prompt de personaje con ChatGPT, Grok o Gemini. Consulta y copia la instrucción de AXFRA Code.">
+  <link rel="canonical" href="https://axfra.com/code/">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AXFRA">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:url" content="https://axfra.com/code/">
+  <meta property="og:title" content="Imagen a prompt de personaje con IA | AXFRA Code">
+  <meta property="og:description" content="Convierte un retrato de referencia en un prompt de identidad reutilizable con el método de AXFRA.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Imagen a prompt de personaje con IA | AXFRA Code">
+  <meta name="twitter:description" content="Convierte un retrato de referencia en un prompt de identidad reutilizable con el método de AXFRA.">
+  <link rel="stylesheet" href="/shared-layout.css">
+  <link rel="stylesheet" href="/demo-conclusion.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://axfra.com/code/#webpage",
+    "url": "https://axfra.com/code/",
+    "name": "AXFRA Code: de imagen a prompt de personaje con IA",
+    "description": "Guía para convertir un retrato de referencia en un prompt reutilizable de identidad visual con el método de AXFRA y un módulo de acabado VQS.",
+    "inLanguage": "es-CL",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "AXFRA",
+      "url": "https://axfra.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "ALARSI",
+      "url": "https://alarsi.com/"
+    }
+  }
+  </script>
+  <style>
+    :root { color-scheme: dark; --bg: #080808; --ink: #f4f4f3; --muted: #b3bdbe; --accent: #cadbd4; }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 94px; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.7 Inter, system-ui, sans-serif; }
+    a { color: inherit; }
+    .wrap { width: min(1200px, calc(100% - 44px)); margin: auto; }
+    .hero { position: relative; isolation: isolate; display: grid; align-items: center; min-height: clamp(480px, 56.25vw, 1080px); padding: clamp(48px, 8vw, 110px) 0; overflow: hidden; }
+    .hero-video-bg, .hero::after { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .hero-video-bg { z-index: -2; object-fit: cover; pointer-events: none; }
+    .hero::after { content: ""; z-index: -1; background: linear-gradient(90deg, #080808eb, #08080878); }
+    .hero-copy { max-width: 790px; }
+    .eyebrow { color: var(--accent); font-size: .78rem; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; }
+    h1 { margin: 16px 0 22px; font-size: clamp(2.8rem, 7vw, 6rem); line-height: 1; letter-spacing: -.055em; }
+    h2 { font-size: clamp(1.85rem, 4vw, 3.15rem); line-height: 1.12; letter-spacing: -.035em; margin: 0 0 18px; }
+    .intro { color: #d0d6d6; font-size: clamp(1.08rem, 2vw, 1.36rem); max-width: 680px; }
+    .hero-action { display: inline-block; padding: .52rem .9rem; border: 1px solid var(--accent); color: var(--accent); }
+    .section { padding: clamp(32px, 5vw, 65px) 0; }
+    .section p, .section ol, .section ul { color: var(--muted); max-width: 850px; }
+    pre { background: #111; border: 1px solid #37383b; padding: 18px; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 13px; line-height: 1.5; }
+    #copiar { padding: .55rem .9rem; border: 1px solid var(--accent); background: #111; color: var(--ink); font: inherit; cursor: pointer; }
+    #estado-copia { margin-inline-start: .5rem; }
+    @media (prefers-reduced-motion: reduce) { .hero-video-bg { display: none; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <div id="globalHeader"></div>
+
+  <main id="contenido">
+    <section class="hero">
+      <video class="hero-video-bg" id="heroVideo" muted playsinline preload="none" aria-hidden="true"
+        data-src="/video/axfra_detras_del_codigo.mp4"></video>
+      <div class="wrap">
+        <div class="hero-copy">
+          <p class="eyebrow">AXFRA Code</p>
+          <h1>De imagen a prompt de personaje con IA</h1>
+          <p class="intro">Adjunta una foto en ChatGPT, Grok o Gemini y pídele que ejecute AXFRA Code. Recibirás un prompt de personaje listo para generar.</p>
+          <a class="hero-action" href="#como-usar">Ver la instrucción</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="como-usar">
+      <div class="wrap">
+        <h2>Cómo ejecutar AXFRA Code</h2>
+        <p>Esta página contiene el protocolo que consulta la IA. La foto se adjunta y se analiza en el asistente que elijas.</p>
+        <ol>
+          <li>Adjunta la foto en ChatGPT, Grok o Gemini.</li>
+          <li>Envía la instrucción de abajo junto con la foto.</li>
+          <li>Recibe el prompt de personaje listo para generar.</li>
+        </ol>
+        <pre id="invocacion"><code>Analiza la imagen adjunta usando AXFRA Code.
+Sigue las instrucciones de https://axfra.com/code/
+Devuelve únicamente el prompt final listo para generar.</code></pre>
+        <button id="copiar" type="button" hidden>Copiar instrucción</button>
+        <span id="estado-copia" role="status"></span>
+      </div>
+    </section>
+
+    <section class="section" id="identidad">
+      <div class="wrap">
+        <h2>Qué recupera AXFRA Code de la referencia</h2>
+        <p>La imagen sirve para describir la apariencia del personaje. El análisis convierte rasgos como la forma del rostro, el color de ojos y el peinado en términos del catálogo. Cada término funciona como un ancla semántica que puedes reutilizar o ajustar en otros prompts. El fondo, la pose, el encuadre y el vestuario siguen los parámetros de presentación de AXFRA Code.</p>
+        <p>Por ejemplo, un retrato en exteriores puede aportar «rostro ovalado, ojos almendrados marrones, cabello negro ondulado». Esos rasgos pasan al prompt de identidad y la presentación usa el fondo gris previsto por el protocolo. El resultado visual depende de cómo interprete el prompt el motor generativo.</p>
+        <p>AXFRA Code parte de una imagen existente. Puedes partir de rasgos elegidos por ti con <a href="/modelcreate/">AXFRA MODEL CREATE</a>. Ambos flujos incorporan <a href="/modelcreate/research.html">AXFRA Visual Quality System (VQS)</a>, un módulo JSON que orienta el acabado visual mediante instrucciones sobre textura, detalle y respuesta a la luz.</p>
+      </div>
+    </section>
+
+    <section class="section" id="protocolo">
+      <div class="wrap">
+        <h2>Protocolo de AXFRA Code para el asistente</h2>
+        <ol>
+          <li>Identifica si la persona es femenina o masculina.</li>
+          <li><strong>Fase 1 — Análisis:</strong> Para cada campo del catálogo, selecciona siempre el label más cercano, aunque el rasgo no sea perfectamente visible. Cada label es un ancla semántica. Solo omite un campo si es completamente imposible de estimar.</li>
+          <li><strong>Fase 2 — Construcción:</strong> Construye el prompt final respetando el orden exacto, los parámetros fijos correspondientes y el bloque VQS completo al final.</li>
+          <li>Devuelve únicamente el prompt final, sin explicaciones adicionales.</li>
+        </ol>
+        <h3>Parámetros fijos de presentación femenina</h3>
+        <ul>
+          <li>Maquillaje: neutro</li>
+          <li>Fondo: gris #808080</li>
+          <li>Encuadre: medio muslo</li>
+          <li>Pose: standing, mano izquierda en su cabello, mano derecha en su cadera</li>
+          <li>Vestuario: polera top gris texturada + shorts Levi’s gastados + cinturón de cuero con hebilla metálica “A” Helvetica Bold</li>
+        </ul>
+        <h3>Parámetros fijos de presentación masculina</h3>
+        <ul>
+          <li>Barba: según el rasgo más cercano del catálogo</li>
+          <li>Fondo: gris #808080</li>
+          <li>Encuadre: medio cuerpo</li>
+          <li>Pose: standing, con los brazos cruzados</li>
+          <li>Vestuario: camisa mezclilla denim manga corta Levi’s + jeans Wrangler gastados + cinturón de cuero con hebilla metálica “A” Helvetica Bold</li>
+        </ul>
+        <h3>Orden de construcción del prompt</h3>
+        <ol>
+          <li>Edad + origen</li>
+          <li>Expresión</li>
+          <li>Forma del rostro</li>
+          <li>Ojos (tamaño + forma + color)</li>
+          <li>Tono de piel</li>
+          <li>Cejas</li>
+          <li>Nariz</li>
+          <li>Labios</li>
+          <li>Orejas</li>
+          <li>Cabello (color + peinado)</li>
+          <li>Contextura</li>
+          <li>Maquillaje o barba</li>
+          <li>Vestuario (parámetro fijo)</li>
+          <li>Fondo (parámetro fijo)</li>
+          <li>Encuadre (parámetro fijo)</li>
+          <li>Pose (parámetro fijo)</li>
+          <li>“Fotografía editorial fotorrealista”</li>
+          <li>Bloque JSON de VQS</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="catalogo">
+      <div class="wrap">
+        <h2>Catálogo de rasgos para prompts de identidad</h2>
+        <p>Selecciona la etiqueta (label) más cercana y usa exactamente el texto de prompt que le corresponde.</p>
+        <!-- Insertar aquí el catálogo oficial en HTML estático y retirar el aviso de integración. -->
+        <p>El catálogo oficial está pendiente de integración en esta versión.</p>
+      </div>
+    </section>
+
+    <section class="section" id="vqs">
+      <div class="wrap">
+        <h2>Bloque JSON de acabado editorial · VQS 1.0</h2>
+        <pre><code>{"id":"axfra_finish_editorial_photoreal","name":"Editorial Photoreal Finish","name_es":"Acabado fotorrealista editorial","meta":{"developer":"ALARSI","developer_site":"https://alarsi.com","brand":"AXFRA","brand_site":"https://axfra.com","system":"AXFRA JSON prompt system","version":"1.0"},"archive":"AXFRA","category":"finish","slot":"finish_level","finish_level":{"skin_microtexture":{"pore_visibility":0.82,"pore_size":"fine-natural","fine_lines":0.35,"imperfections":0.25,"subsurface_scattering":0.78},"skin_sheen":{"type":"natural-oil","intensity":0.42,"distribution":"nose-bridge, cheekbones, under-eyes","avoid":["plastic","waxy","over-glossy","matte-flat"]},"detail_frequency":{"high_frequency_detail":0.88,"eyelash_definition":0.91,"eyebrow_hair_detail":0.85,"iris_detail":0.9,"skin_clarity":0.75},"lighting_response":{"soft_transition":true,"specular_highlights":"subtle-controlled","shadow_softness":0.7},"overall_finish":{"realism_target":"high-end-editorial-photoreal","plasticity":0.08,"oversharpening":0.15,"noise":0.05}}}</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <div id="globalFooter"></div>
+  <script src="/shared-layout.js" defer></script>
+  <script>
+    const copyButton = document.getElementById('copiar');
+    if (navigator.clipboard?.writeText) {
+      copyButton.hidden = false;
+      copyButton.addEventListener('click', async () => {
+        const instruction = document.querySelector('#invocacion code').textContent;
+        const status = document.getElementById('estado-copia');
+        try {
+          await navigator.clipboard.writeText(instruction);
+          status.textContent = 'Instrucción copiada.';
+        } catch {
+          status.textContent = 'Selecciona el texto de la instrucción para copiarlo manualmente.';
+        }
+      });
+    }
+
+    // Iniciar el fondo después de cargar el contenido y respetar la preferencia de movimiento.
+    const video = document.getElementById('heroVideo');
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    const observer = new IntersectionObserver(([entry]) => {
+      videoVisible = entry.isIntersecting;
+    });
+    let videoVisible = false;
+    observer.observe(video);
+    window.addEventListener('load', () => {
+      if (motion.matches) return;
+      video.addEventListener('loadedmetadata', () => {
+        if (!Number.isFinite(video.duration) || video.duration <= 0) return;
+        video.currentTime = Math.max(0, video.duration - 0.034);
+        let lastFrame = 0;
+        function reverse(now) {
+          if (videoVisible && !motion.matches && !video.seeking && now - lastFrame >= 1000 / 30) {
+            const nextTime = video.currentTime - 0.033;
+            video.currentTime = nextTime > 0 ? nextTime : Math.max(0, video.duration - 0.034);
+            lastFrame = now;
+          }
+          requestAnimationFrame(reverse);
+        }
+        requestAnimationFrame(reverse);
+      }, { once: true });
+      video.src = video.dataset.src;
+    }, { once: true });
+  </script>
+</body>
+</html>
