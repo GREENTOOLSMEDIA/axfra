@@ -143,6 +143,12 @@ Devuelve únicamente el prompt final listo para generar.</code></pre>
           <li>Edad + origen. Si la entrada es un nombre, antepón el nombre de la persona.</li>
           <li>Expresión</li>
           <li>Forma del rostro</li>
+          <li>Altura de la frente</li>
+          <li>Ancho de la frente</li>
+          <li>Línea de nacimiento del cabello</li>
+          <li>Prominencia de los pómulos</li>
+          <li>Hoyuelos en las mejillas</li>
+          <li>Hoyuelo en el mentón</li>
           <li>Ojos (tamaño + forma + color)</li>
           <li>Tono de piel</li>
           <li>Cejas</li>
@@ -166,7 +172,7 @@ Devuelve únicamente el prompt final listo para generar.</code></pre>
       <div class="wrap">
         <h2>Catálogo de rasgos para prompts de identidad</h2>
         <p>Selecciona la etiqueta (label) más cercana y usa exactamente el texto de prompt que le corresponde.</p>
-        <p>Etiquetas y textos de <a href="/modelcreate/builder/">AXFRA MODEL CREATE</a> aplicables al protocolo. Combina los subcampos como «ojos + tamaño + forma + color» y «cabello + color + peinado».</p>
+        <p>El catálogo reúne rasgos de AXFRA Code y de <a href="/modelcreate/builder/">AXFRA MODEL CREATE</a>. Combina los subcampos como «ojos + tamaño + forma + color» y «cabello + color + peinado».</p>
         <table>
           <caption>Edad · Femenino</caption>
           <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
@@ -229,6 +235,61 @@ Devuelve únicamente el prompt final listo para generar.</code></pre>
             <tr><th scope="row">Triangular</th><td>rostro triangular</td></tr>
           </tbody>
         </table>
+        <table>
+          <caption>Altura de la frente</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Baja</th><td>frente baja</td></tr>
+            <tr><th scope="row">Media</th><td>frente de altura media</td></tr>
+            <tr><th scope="row">Alta</th><td>frente alta</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Ancho de la frente</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Estrecha</th><td>frente estrecha</td></tr>
+            <tr><th scope="row">Media</th><td>frente de ancho medio</td></tr>
+            <tr><th scope="row">Ancha</th><td>frente ancha</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Línea de nacimiento del cabello</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Redondeada</th><td>línea de nacimiento del cabello redondeada</td></tr>
+            <tr><th scope="row">Rectangular</th><td>línea de nacimiento del cabello rectangular</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Prominencia de los pómulos</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Baja</th><td>pómulos poco prominentes</td></tr>
+            <tr><th scope="row">Media</th><td>pómulos moderadamente prominentes</td></tr>
+            <tr><th scope="row">Alta</th><td>pómulos prominentes</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Hoyuelos en las mejillas</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Ninguno</th><td>mejillas sin hoyuelos</td></tr>
+            <tr><th scope="row">Leves</th><td>hoyuelos leves en las mejillas</td></tr>
+            <tr><th scope="row">Moderados</th><td>hoyuelos moderados en las mejillas</td></tr>
+            <tr><th scope="row">Marcados</th><td>hoyuelos marcados en las mejillas</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Hoyuelo en el mentón</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Ninguno</th><td>mentón sin hoyuelo</td></tr>
+            <tr><th scope="row">Medio</th><td>hoyuelo redondeado moderado en el centro del mentón</td></tr>
+            <tr><th scope="row">Acentuado</th><td>hoyuelo redondeado acentuado en el centro del mentón</td></tr>
+          </tbody>
+        </table>
+        <p>Si el rasgo del mentón es una línea, usa «hendidura vertical en el centro del mentón» en el campo del mentón.</p>
         <table>
           <caption>Tamaño de ojos</caption>
           <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
