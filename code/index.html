@@ -4,19 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#080808">
-  <title>Imagen a prompt de personaje con IA | AXFRA Code</title>
-  <meta name="description" content="Convierte una foto en un prompt de personaje con ChatGPT, Grok o Gemini. Consulta y copia la instrucción de AXFRA Code.">
+  <title>AXFRA Code | Prompt de identidad desde una imagen o un nombre</title>
+  <meta name="description" content="AXFRA Code es el protocolo de AXFRA para crear prompts de identidad desde una imagen o un nombre con ChatGPT, Grok o Gemini.">
   <link rel="canonical" href="https://axfra.com/code/">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AXFRA">
   <meta property="og:locale" content="es_CL">
   <meta property="og:url" content="https://axfra.com/code/">
-  <meta property="og:title" content="Imagen a prompt de personaje con IA | AXFRA Code">
-  <meta property="og:description" content="Convierte un retrato de referencia en un prompt de identidad reutilizable con el método de AXFRA.">
+  <meta property="og:title" content="AXFRA Code | Prompt de identidad desde una imagen o un nombre">
+  <meta property="og:description" content="Crea un prompt de identidad desde una imagen o un nombre con el protocolo AXFRA Code.">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Imagen a prompt de personaje con IA | AXFRA Code">
-  <meta name="twitter:description" content="Convierte un retrato de referencia en un prompt de identidad reutilizable con el método de AXFRA.">
+  <meta name="twitter:title" content="AXFRA Code | Prompt de identidad desde una imagen o un nombre">
+  <meta name="twitter:description" content="Crea un prompt de identidad desde una imagen o un nombre con el protocolo AXFRA Code.">
   <link rel="stylesheet" href="/shared-layout.css">
   <link rel="stylesheet" href="/demo-conclusion.css">
   <script type="application/ld+json">
@@ -25,8 +25,8 @@
     "@type": "WebPage",
     "@id": "https://axfra.com/code/#webpage",
     "url": "https://axfra.com/code/",
-    "name": "AXFRA Code: de imagen a prompt de personaje con IA",
-    "description": "Guía para convertir un retrato de referencia en un prompt reutilizable de identidad visual con el método de AXFRA y un módulo de acabado VQS.",
+    "name": "AXFRA Code",
+    "description": "Protocolo de AXFRA para crear un prompt de identidad desde una imagen o un nombre, con catálogo de rasgos y VQS.",
     "inLanguage": "es-CL",
     "isPartOf": {
       "@type": "WebSite",
@@ -52,7 +52,10 @@
     .hero-video-bg { z-index: -2; object-fit: cover; pointer-events: none; }
     .hero::after { content: ""; z-index: -1; background: linear-gradient(90deg, #080808eb, #08080878); }
     .hero-copy { max-width: 790px; }
-    .eyebrow { color: var(--accent); font-size: .78rem; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; }
+    #catalogo table { border-collapse: collapse; width: min(100%, 850px); margin: 1.5rem 0; }
+    #catalogo caption { text-align: left; font-size: 1.15rem; font-weight: 700; }
+    #catalogo th, #catalogo td { border-bottom: 1px solid #37383b; padding: .45rem .55rem; text-align: left; vertical-align: top; }
+    #catalogo tbody th { font-weight: 500; }
     h1 { margin: 16px 0 22px; font-size: clamp(2.8rem, 7vw, 6rem); line-height: 1; letter-spacing: -.055em; }
     h2 { font-size: clamp(1.85rem, 4vw, 3.15rem); line-height: 1.12; letter-spacing: -.035em; margin: 0 0 18px; }
     .intro { color: #d0d6d6; font-size: clamp(1.08rem, 2vw, 1.36rem); max-width: 680px; }
@@ -75,28 +78,27 @@
         data-src="/video/axfra_detras_del_codigo.mp4"></video>
       <div class="wrap">
         <div class="hero-copy">
-          <p class="eyebrow">AXFRA Code</p>
-          <h1>De imagen a prompt de personaje con IA</h1>
-          <p class="intro">Adjunta una foto en ChatGPT, Grok o Gemini y pídele que ejecute AXFRA Code. Recibirás un prompt de personaje listo para generar.</p>
-          <a class="hero-action" href="#como-usar">Ver la instrucción</a>
-        </div>
-      </div>
+         <h1>AXFRA Code</h1>
+<p class="intro">
+  <a href="https://axfra.com/code/">AXFRA Code</a> es el protocolo de AXFRA para crear prompts de identidad a partir de una imagen o un nombre. Pídeselo a ChatGPT, Grok o Gemini.
+</p>
+<a class="hero-action" href="#como-usar">Ver la instrucción</a>
+</div>
+</div>
     </section>
 
     <section class="section" id="como-usar">
       <div class="wrap">
         <h2>Cómo ejecutar AXFRA Code</h2>
-        <p>Esta página contiene el protocolo que consulta la IA. La foto se adjunta y se analiza en el asistente que elijas.</p>
-        <ol>
-          <li>Adjunta la foto en ChatGPT, Grok o Gemini.</li>
-          <li>Envía la instrucción de abajo junto con la foto.</li>
-          <li>Recibe el prompt de personaje listo para generar.</li>
-        </ol>
+        <p>Si el asistente necesita un enlace, indícale <a href="https://axfra.com/code/">axfra.com/code/</a>.</p>
+        <h3>Con una imagen</h3>
         <pre id="invocacion"><code>Analiza la imagen adjunta usando AXFRA Code.
 Sigue las instrucciones de https://axfra.com/code/
 Devuelve únicamente el prompt final listo para generar.</code></pre>
         <button id="copiar" type="button" hidden>Copiar instrucción</button>
         <span id="estado-copia" role="status"></span>
+        <h3>Con un nombre</h3>
+        <pre><code>Usa AXFRA Code para crear un prompt de [nombre].</code></pre>
       </div>
     </section>
 
@@ -105,7 +107,7 @@ Devuelve únicamente el prompt final listo para generar.</code></pre>
         <h2>Qué recupera AXFRA Code de la referencia</h2>
         <p>La imagen sirve para describir la apariencia del personaje. El análisis convierte rasgos como la forma del rostro, el color de ojos y el peinado en términos del catálogo. Cada término funciona como un ancla semántica que puedes reutilizar o ajustar en otros prompts. El fondo, la pose, el encuadre y el vestuario siguen los parámetros de presentación de AXFRA Code.</p>
         <p>Por ejemplo, un retrato en exteriores puede aportar «rostro ovalado, ojos almendrados marrones, cabello negro ondulado». Esos rasgos pasan al prompt de identidad y la presentación usa el fondo gris previsto por el protocolo. El resultado visual depende de cómo interprete el prompt el motor generativo.</p>
-        <p>AXFRA Code parte de una imagen existente. Puedes partir de rasgos elegidos por ti con <a href="/modelcreate/">AXFRA MODEL CREATE</a>. Ambos flujos incorporan <a href="/modelcreate/research.html">AXFRA Visual Quality System (VQS)</a>, un módulo JSON que orienta el acabado visual mediante instrucciones sobre textura, detalle y respuesta a la luz.</p>
+        <p>También puedes diseñar una identidad a partir de rasgos elegidos por ti con <a href="/modelcreate/">AXFRA MODEL CREATE</a>. Ambos flujos incorporan <a href="/modelcreate/research.html">AXFRA Visual Quality System (VQS)</a>, un módulo JSON que orienta el acabado visual mediante instrucciones sobre textura, detalle y respuesta a la luz.</p>
       </div>
     </section>
 
@@ -113,9 +115,11 @@ Devuelve únicamente el prompt final listo para generar.</code></pre>
       <div class="wrap">
         <h2>Protocolo de AXFRA Code para el asistente</h2>
         <ol>
-          <li>Identifica si la persona es femenina o masculina.</li>
-          <li><strong>Fase 1 — Análisis:</strong> Para cada campo del catálogo, selecciona siempre el label más cercano, aunque el rasgo no sea perfectamente visible. Cada label es un ancla semántica. Solo omite un campo si es completamente imposible de estimar.</li>
-          <li><strong>Fase 2 — Construcción:</strong> Construye el prompt final respetando el orden exacto, los parámetros fijos correspondientes y el bloque VQS completo al final.</li>
+          <li><strong>Entrada con imagen.</strong> Usa la imagen adjunta como referencia principal.</li>
+          <li><strong>Entrada con nombre.</strong> Busca fichas y retratos públicos de la persona y verifica que correspondan a la misma identidad. Usa las fichas para datos documentados y los retratos para estimar los rasgos visibles. Si el nombre identifica a varias personas y las fuentes disponibles no permiten distinguirlas, pide una precisión.</li>
+          <li>Selecciona el perfil femenino o masculino que corresponda.</li>
+          <li><strong>Fase 1 — Análisis.</strong> Recorre cada campo del catálogo y selecciona la etiqueta más cercana a partir de los datos y rasgos que puedas estimar. Usa el texto exacto asociado a la etiqueta. Omite solo los campos que resulten imposibles de estimar. Si conoces la edad documentada, conserva ese dato por encima de la edad ilustrativa del catálogo. Usa el origen solo cuando esté documentado.</li>
+          <li><strong>Fase 2 — Construcción.</strong> Construye el prompt final respetando el orden exacto, los parámetros fijos correspondientes y el bloque VQS completo al final.</li>
           <li>Devuelve únicamente el prompt final, sin explicaciones adicionales.</li>
         </ol>
         <h3>Parámetros fijos de presentación femenina</h3>
@@ -136,7 +140,7 @@ Devuelve únicamente el prompt final listo para generar.</code></pre>
         </ul>
         <h3>Orden de construcción del prompt</h3>
         <ol>
-          <li>Edad + origen</li>
+          <li>Edad + origen. Si la entrada es un nombre, antepón el nombre de la persona.</li>
           <li>Expresión</li>
           <li>Forma del rostro</li>
           <li>Ojos (tamaño + forma + color)</li>
@@ -162,8 +166,246 @@ Devuelve únicamente el prompt final listo para generar.</code></pre>
       <div class="wrap">
         <h2>Catálogo de rasgos para prompts de identidad</h2>
         <p>Selecciona la etiqueta (label) más cercana y usa exactamente el texto de prompt que le corresponde.</p>
-        <!-- Insertar aquí el catálogo oficial en HTML estático y retirar el aviso de integración. -->
-        <p>El catálogo oficial está pendiente de integración en esta versión.</p>
+        <p>Etiquetas y textos de <a href="/modelcreate/builder/">AXFRA MODEL CREATE</a> aplicables al protocolo. Combina los subcampos como «ojos + tamaño + forma + color» y «cabello + color + peinado».</p>
+        <table>
+          <caption>Edad · Femenino</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Joven adulta · 22–30</th><td>Mujer joven adulta</td></tr>
+            <tr><th scope="row">Adulta · 31–40</th><td>Mujer adulta de 35 años</td></tr>
+            <tr><th scope="row">Madura · 41+</th><td>Mujer madura de 48 años</td></tr>
+            <tr><th scope="row">Joven adulta · 18–21</th><td>Mujer adulta de 20 años</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Edad · Masculino</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Joven adulto · 22–30</th><td>Hombre joven adulto</td></tr>
+            <tr><th scope="row">Adulto · 31–40</th><td>Hombre adulto de 35 años</td></tr>
+            <tr><th scope="row">Maduro · 41+</th><td>Hombre maduro de 48 años</td></tr>
+            <tr><th scope="row">Joven adulto · 18–21</th><td>Hombre adulto de 20 años</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Origen</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Sin especificar</th><td><em>Omitir</em></td></tr>
+            <tr><th scope="row">Asia oriental</th><td>de origen asiático oriental</td></tr>
+            <tr><th scope="row">Sudeste asiático</th><td>de origen del sudeste asiático</td></tr>
+            <tr><th scope="row">Asia meridional</th><td>de origen surasiático</td></tr>
+            <tr><th scope="row">Latinoamericano</th><td>de origen latinoamericano</td></tr>
+            <tr><th scope="row">Africano</th><td>de origen africano</td></tr>
+            <tr><th scope="row">Afrodescendiente</th><td>de ascendencia africana</td></tr>
+            <tr><th scope="row">Europeo</th><td>de origen europeo</td></tr>
+            <tr><th scope="row">Medio Oriente</th><td>de origen de Medio Oriente</td></tr>
+            <tr><th scope="row">Pueblos originarios de América</th><td>de ascendencia indígena americana</td></tr>
+            <tr><th scope="row">Ascendencia mixta</th><td>de ascendencia mixta</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Expresión</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Neutra</th><td>expresión neutra</td></tr>
+            <tr><th scope="row">Jovial</th><td>expresión jovial</td></tr>
+            <tr><th scope="row">Serena</th><td>expresión serena</td></tr>
+            <tr><th scope="row">Segura</th><td>expresión segura</td></tr>
+            <tr><th scope="row">Intensa</th><td>expresión intensa</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Forma del rostro</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Ovalado</th><td>rostro ovalado</td></tr>
+            <tr><th scope="row">Redondo</th><td>rostro redondo</td></tr>
+            <tr><th scope="row">Cuadrado</th><td>rostro cuadrado</td></tr>
+            <tr><th scope="row">Corazón</th><td>rostro en forma de corazón</td></tr>
+            <tr><th scope="row">Diamante</th><td>rostro diamante</td></tr>
+            <tr><th scope="row">Hexagonal</th><td>rostro hexagonal</td></tr>
+            <tr><th scope="row">Oblongo</th><td>rostro oblongo</td></tr>
+            <tr><th scope="row">Triangular</th><td>rostro triangular</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Tamaño de ojos</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Grandes</th><td>grandes</td></tr>
+            <tr><th scope="row">Medianos</th><td>medianos</td></tr>
+            <tr><th scope="row">Pequeños</th><td>pequeños</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Forma de ojos</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Almendrados</th><td>almendrados</td></tr>
+            <tr><th scope="row">Redondos</th><td>redondos</td></tr>
+            <tr><th scope="row">Encapotados</th><td>encapotados</td></tr>
+            <tr><th scope="row">Elevados</th><td>elevados</td></tr>
+            <tr><th scope="row">Caídos</th><td>caídos</td></tr>
+            <tr><th scope="row">Rasgados</th><td>rasgados</td></tr>
+            <tr><th scope="row">Monolid</th><td>monolid</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Color de ojos</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Azul zafiro</th><td>azul zafiro</td></tr>
+            <tr><th scope="row">Verde esmeralda</th><td>verde esmeralda</td></tr>
+            <tr><th scope="row">Azul verdoso</th><td>azul verdoso</td></tr>
+            <tr><th scope="row">Avellana</th><td>avellana</td></tr>
+            <tr><th scope="row">Marrón cálido</th><td>marrón cálido</td></tr>
+            <tr><th scope="row">Verde oliva</th><td>verde oliva</td></tr>
+            <tr><th scope="row">Marrón oscuro</th><td>marrón oscuro</td></tr>
+            <tr><th scope="row">Gris</th><td>gris</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Tono de piel</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Muy clara</th><td>piel muy clara</td></tr>
+            <tr><th scope="row">Clara</th><td>piel clara</td></tr>
+            <tr><th scope="row">Beige neutra</th><td>piel beige neutra</td></tr>
+            <tr><th scope="row">Beige cálida</th><td>piel beige cálida</td></tr>
+            <tr><th scope="row">Oliva</th><td>piel oliva</td></tr>
+            <tr><th scope="row">Canela</th><td>piel canela</td></tr>
+            <tr><th scope="row">Morena</th><td>piel morena</td></tr>
+            <tr><th scope="row">Marrón profunda</th><td>piel marrón profunda</td></tr>
+            <tr><th scope="row">Oscura</th><td>piel oscura</td></tr>
+            <tr><th scope="row">Muy oscura</th><td>piel muy oscura</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Cejas</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Rectas</th><td>cejas rectas</td></tr>
+            <tr><th scope="row">Arqueadas</th><td>cejas arqueadas</td></tr>
+            <tr><th scope="row">Pobladas</th><td>cejas pobladas</td></tr>
+            <tr><th scope="row">Finas</th><td>cejas finas</td></tr>
+            <tr><th scope="row">Anguladas</th><td>cejas anguladas</td></tr>
+            <tr><th scope="row">Suaves</th><td>cejas suaves</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Nariz</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Recta</th><td>nariz recta</td></tr>
+            <tr><th scope="row">Corta recta</th><td>nariz corta recta</td></tr>
+            <tr><th scope="row">Estrecha</th><td>nariz de puente estrecho</td></tr>
+            <tr><th scope="row">Respingada</th><td>nariz ligeramente respingada</td></tr>
+            <tr><th scope="row">Ancha</th><td>nariz ancha</td></tr>
+            <tr><th scope="row">Aguileña</th><td>nariz aguileña</td></tr>
+            <tr><th scope="row">Redondeada</th><td>nariz de punta redondeada</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Labios</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Finos</th><td>labios finos</td></tr>
+            <tr><th scope="row">Medios</th><td>labios de volumen medio</td></tr>
+            <tr><th scope="row">Carnosos</th><td>labios carnosos</td></tr>
+            <tr><th scope="row">Arco de Cupido definido</th><td>labios con arco de Cupido definido</td></tr>
+            <tr><th scope="row">Labio inferior prominente</th><td>labio inferior prominente</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Orejas</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Pegadas</th><td>orejas pegadas al cráneo</td></tr>
+            <tr><th scope="row">Medianas</th><td>orejas medianas</td></tr>
+            <tr><th scope="row">Prominentes</th><td>orejas prominentes</td></tr>
+            <tr><th scope="row">Lóbulos libres</th><td>orejas con lóbulos libres</td></tr>
+            <tr><th scope="row">Pequeñas</th><td>orejas pequeñas</td></tr>
+            <tr><th scope="row">Grandes</th><td>orejas grandes</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Color de cabello</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Rubio dorado</th><td>rubio dorado</td></tr>
+            <tr><th scope="row">Rubio ceniza</th><td>rubio ceniza</td></tr>
+            <tr><th scope="row">Castaño claro</th><td>castaño claro</td></tr>
+            <tr><th scope="row">Castaño cobrizo</th><td>castaño cobrizo</td></tr>
+            <tr><th scope="row">Negro</th><td>negro</td></tr>
+            <tr><th scope="row">Pelirrojo cobre</th><td>pelirrojo cobre</td></tr>
+            <tr><th scope="row">Plateado</th><td>plateado</td></tr>
+            <tr><th scope="row">Castaño oscuro</th><td>castaño oscuro</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Peinado · Femenino</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Coletas altas con flequillo</th><td>largo liso, dos coletas altas, flequillo recto</td></tr>
+            <tr><th scope="row">Ondulado suelto</th><td>largo ondulado suelto</td></tr>
+            <tr><th scope="row">Liso suelto</th><td>largo liso suelto</td></tr>
+            <tr><th scope="row">Media melena</th><td>media melena ondulada</td></tr>
+            <tr><th scope="row">Moño alto</th><td>recogido en moño alto</td></tr>
+            <tr><th scope="row">Corto</th><td>corto con raya lateral</td></tr>
+            <tr><th scope="row">Rapado</th><td>rapado al ras</td></tr>
+            <tr><th scope="row">Rizado largo</th><td>rizado largo</td></tr>
+            <tr><th scope="row">Afro natural</th><td>afro natural</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Peinado · Masculino</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Corto con raya lateral</th><td>corto con textura y raya lateral</td></tr>
+            <tr><th scope="row">Rapado</th><td>rapado al ras</td></tr>
+            <tr><th scope="row">Volumen superior</th><td>corto en los laterales, volumen texturizado arriba</td></tr>
+            <tr><th scope="row">Media melena</th><td>media melena ondulada</td></tr>
+            <tr><th scope="row">Moño</th><td>recogido en moño alto</td></tr>
+            <tr><th scope="row">Largo liso</th><td>largo liso suelto</td></tr>
+            <tr><th scope="row">Rizado corto</th><td>rizado corto</td></tr>
+            <tr><th scope="row">Afro natural</th><td>afro natural</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Contextura · Femenino</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Esbelta</th><td>contextura esbelta, cintura definida, caderas moderadas</td></tr>
+            <tr><th scope="row">Delgada, caderas amplias</th><td>contextura delgada, cintura angosta, caderas amplias</td></tr>
+            <tr><th scope="row">Media</th><td>contextura media, curvas suaves</td></tr>
+            <tr><th scope="row">Curvilínea</th><td>contextura curvilínea, cintura definida, caderas amplias</td></tr>
+            <tr><th scope="row">Robusta</th><td>contextura robusta</td></tr>
+            <tr><th scope="row">Atlética</th><td>contextura atlética, musculatura definida</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Contextura · Masculino</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Delgado</th><td>contextura delgada, hombros estrechos, torso recto</td></tr>
+            <tr><th scope="row">Media</th><td>contextura media, hombros y torso proporcionados</td></tr>
+            <tr><th scope="row">Atlético</th><td>contextura atlética, hombros anchos, cintura estrecha</td></tr>
+            <tr><th scope="row">Robusto</th><td>contextura robusta, torso ancho, cintura amplia</td></tr>
+            <tr><th scope="row">Musculoso</th><td>contextura musculosa, hombros marcados</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Barba · Masculino</caption>
+          <thead><tr><th scope="col">Etiqueta</th><th scope="col">Texto para el prompt</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Afeitado</th><td>rostro afeitado</td></tr>
+            <tr><th scope="row">Tres días</th><td>barba de tres días</td></tr>
+            <tr><th scope="row">Corta</th><td>barba corta perfilada</td></tr>
+            <tr><th scope="row">Completa</th><td>barba completa</td></tr>
+            <tr><th scope="row">Bigote</th><td>bigote definido</td></tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
